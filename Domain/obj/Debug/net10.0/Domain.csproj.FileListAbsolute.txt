@@ -20,3 +20,4 @@ C:\Users\mardin it\OneDrive\Desktop\.net projects\week7\SomonTj_Final\Domain\obj
 C:\Users\mardin it\OneDrive\Desktop\.net projects\week7\SomonTj_Final\Domain\obj\Debug\net10.0\refint\Domain.dll
 C:\Users\mardin it\OneDrive\Desktop\.net projects\week7\SomonTj_Final\Domain\obj\Debug\net10.0\Domain.pdb
 C:\Users\mardin it\OneDrive\Desktop\.net projects\week7\SomonTj_Final\Domain\obj\Debug\net10.0\ref\Domain.dll
+C:\Users\mardin it\OneDrive\Desktop\.net projects\week7\SomonTj_Final\Domain\obj\Debug\net10.0\Domain.sourcelink.json

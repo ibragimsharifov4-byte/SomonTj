@@ -1,10 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "nZ4prkAm55w=",
+  "dgSpecHash": "f0nVNsLa/+w=",
   "success": true,
   "projectFilePath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week7\\SomonTj_Final\\WebApi\\WebApi.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\mardin it\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
+    "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.aspnetcore.identity.entityframeworkcore\\10.0.0\\microsoft.aspnetcore.identity.entityframeworkcore.10.0.0.nupkg.sha512",
     "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.build\\17.7.2\\microsoft.build.17.7.2.nupkg.sha512",
     "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.build.framework\\17.14.28\\microsoft.build.framework.17.14.28.nupkg.sha512",
     "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.build.tasks.core\\17.14.28\\microsoft.build.tasks.core.17.14.28.nupkg.sha512",

@@ -372,3 +372,5 @@ C:\Users\mardin it\OneDrive\Desktop\.net projects\week7\SomonTj_Final\WebApi\obj
 C:\Users\mardin it\OneDrive\Desktop\.net projects\week7\SomonTj_Final\WebApi\obj\Debug\net10.0\WebApi.pdb
 C:\Users\mardin it\OneDrive\Desktop\.net projects\week7\SomonTj_Final\WebApi\obj\Debug\net10.0\WebApi.genruntimeconfig.cache
 C:\Users\mardin it\OneDrive\Desktop\.net projects\week7\SomonTj_Final\WebApi\obj\Debug\net10.0\ref\WebApi.dll
+C:\Users\mardin it\OneDrive\Desktop\.net projects\week7\SomonTj_Final\WebApi\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\mardin it\OneDrive\Desktop\.net projects\week7\SomonTj_Final\WebApi\obj\Debug\net10.0\WebApi.sourcelink.json
