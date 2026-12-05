@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week7\\SomonTj_Final\\Domain\\Domain.csproj",
+      "projectUniqueName": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week7\\SomonTj_Final_JWT_fixed\\Domain\\Domain.csproj",
       "projectName": "Domain",
-      "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week7\\SomonTj_Final\\Domain\\Domain.csproj",
+      "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week7\\SomonTj_Final_JWT_fixed\\Domain\\Domain.csproj",
       "packagesPath": "C:\\Users\\mardin it\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week7\\SomonTj_Final\\Domain\\obj\\",
+      "outputPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week7\\SomonTj_Final_JWT_fixed\\Domain\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\mardin it\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -45,7 +45,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.300"
+      "SdkAnalysisLevel": "10.0.400"
     },
     "frameworks": {
       "net10.0": {
@@ -67,7 +67,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",
