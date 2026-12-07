@@ -182,6 +182,14 @@
           }
         }
       },
+      "Quartz/4.9.2": {
+        "runtime": {
+          "lib/net10.0/Quartz.dll": {
+            "assemblyVersion": "4.9.2.0",
+            "fileVersion": "4.9.2.0"
+          }
+        }
+      },
       "System.IdentityModel.Tokens.Jwt/8.0.1": {
         "dependencies": {
           "Microsoft.IdentityModel.JsonWebTokens": "8.0.1",
@@ -209,7 +217,8 @@
           "Microsoft.AspNetCore.Authentication.JwtBearer": "10.0.0",
           "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "10.0.0",
           "Microsoft.EntityFrameworkCore": "10.0.0",
-          "Npgsql.EntityFrameworkCore.PostgreSQL": "10.0.0"
+          "Npgsql.EntityFrameworkCore.PostgreSQL": "10.0.0",
+          "Quartz": "4.9.2"
         },
         "runtime": {
           "Infrastructure.dll": {
@@ -337,6 +346,13 @@
       "sha512": "sha512-E2+uSWxSB8LdsUVwPaqRWOcGOP92biry2JEwc0KJMdLJF+aZdczeIdEXVwEyv4nSVMQJH0o8tLhyAMiR6VF0lw==",
       "path": "npgsql.entityframeworkcore.postgresql/10.0.0",
       "hashPath": "npgsql.entityframeworkcore.postgresql.10.0.0.nupkg.sha512"
+    },
+    "Quartz/4.9.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Rv0P5tFLHQH1TL6EVrdGUh2gWrv8A1HRPMHJaip9qBypjDqvTm7OfQ622i1FisOber/O9R81sN5dLNyKc4uKJg==",
+      "path": "quartz/4.9.2",
+      "hashPath": "quartz.4.9.2.nupkg.sha512"
     },
     "System.IdentityModel.Tokens.Jwt/8.0.1": {
       "type": "package",

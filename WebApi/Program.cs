@@ -3,6 +3,7 @@ using Application.Interfaces;
 using Application.Services;
 using Domain.Interfaces;
 using Infrastructure.Data;
+using Infrastructure.Jobs;
 using Infrastructure.Repositories;
 using Infrastructure.Services;
 using Infrastructure.Users;
@@ -11,6 +12,7 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 using Microsoft.OpenApi;
+using Quartz;
 using WebApi.MiddleWares;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -89,6 +91,24 @@ builder.Services
 builder.Services.AddAuthorization();
 
 builder.Services.AddScoped<TokenService>();
+
+builder.Services.AddQuartz(x =>
+{
+    var jobKey = new JobKey(nameof(NotificationJob));
+
+    x.AddJob<NotificationJob>(opts => 
+        opts.WithIdentity(jobKey));
+
+    x.AddTrigger(opts => opts
+        .ForJob(jobKey)
+        .WithIdentity("NotificationJob-trigger")
+        .WithCronSchedule("0 0 3 * * ?"));
+});
+
+builder.Services.AddQuartzHostedService(options =>
+{
+    options.WaitForJobsToComplete = true;
+});
 
 builder.Services.AddScoped<ICategoryRepository, CategoryRepository>();
 builder.Services.AddScoped<ICityRepository, CityRepository>();
