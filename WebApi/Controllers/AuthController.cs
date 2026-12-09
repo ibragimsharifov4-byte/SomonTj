@@ -1,6 +1,7 @@
 using System.Net;
 using System.Text;
 using Application.DTOs.Auth;
+using Asp.Versioning;
 using Infrastructure.Services;
 using Infrastructure.Users;
 using Microsoft.AspNetCore.Identity;
@@ -9,7 +10,8 @@ using Microsoft.AspNetCore.Mvc;
 namespace WebApi.Controllers;
 
 [ApiController]
-[Route("api/[controller]")]
+[ApiVersion("1.0")]
+[Route("api/v{version:apiVersion}/[controller]")]
 public class AuthController : ControllerBase
 {
     private readonly UserManager<AppUser> _userManager;

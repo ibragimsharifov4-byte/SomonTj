@@ -5,15 +5,21 @@ using Application.Responses;
 using Domain.Entities;
 using Domain.Filters;
 using Domain.Interfaces;
+using Microsoft.Extensions.Caching.Memory;
 
 namespace Application.Services;
 
-public class ProductService(IProductRepository repository) : IProductService
+public class ProductService(IProductRepository repository, IMemoryCache cache) : IProductService
 {
+    private readonly IMemoryCache _cache = cache;
     private readonly IProductRepository _product = repository;
 
     public async Task<PagedApiResponses<List<GetProductDto>>> GetProducts(ProductFilter filter)
     {
+        var key = $"products_{filter.Name}_{filter.CategoryId}_{filter.CityId}_{filter.UserId}_{filter.IsSellible}_{filter.PageNumber}_{filter.PageSize}";
+        if (_cache.TryGetValue(key, out PagedApiResponses<List<GetProductDto>>? cached))
+            return cached!;
+
         var res = await _product.GetProducts(filter);
         var dtos = res.Items.Select(x => new GetProductDto
         {
@@ -28,11 +34,17 @@ public class ProductService(IProductRepository repository) : IProductService
             CityId = x.CityId,
             UserId = x.UserId
         }).ToList();
-        return new PagedApiResponses<List<GetProductDto>>(HttpStatusCode.OK, "All Products", dtos, res.TotalRecords, filter.PageNumber, filter.PageSize);
+        var response = new PagedApiResponses<List<GetProductDto>>(HttpStatusCode.OK, "All Products", dtos, res.TotalRecords, filter.PageNumber, filter.PageSize);
+        _cache.Set(key, response, TimeSpan.FromMinutes(5));
+        return response;
     }
 
     public async Task<ApiResponses<GetProductDto>> GetProductById(int id)
     {
+        var key = $"product_{id}";
+        if (_cache.TryGetValue(key, out ApiResponses<GetProductDto>? cached))
+            return cached!;
+
         var res = await _product.GetProductById(id);
         if (res == null)
             return new ApiResponses<GetProductDto>(HttpStatusCode.NotFound, "Product not found", null);
@@ -50,7 +62,9 @@ public class ProductService(IProductRepository repository) : IProductService
             CityId = res.CityId,
             UserId = res.UserId
         };
-        return new ApiResponses<GetProductDto>(HttpStatusCode.OK, "Product found", dto);
+        var response = new ApiResponses<GetProductDto>(HttpStatusCode.OK, "Product found", dto);
+        _cache.Set(key, response, TimeSpan.FromMinutes(5));
+        return response;
     }
 
     public async Task<PagedApiResponses<List<GetProductDto>>> GetProductsByCategory(int categoryId, PaginationFilter pagination)
@@ -104,7 +118,6 @@ public class ProductService(IProductRepository repository) : IProductService
 
     public async Task<ApiResponses<bool>> UpdateProduct(UpdateProductDto dto)
     {
-        // Берём товар из базы, чтобы не обнулить Views, Likes и CreateAt
         var product = await _product.GetProductById(dto.Id);
         if (product == null)
             return new ApiResponses<bool>(HttpStatusCode.NotFound, "Product not found", false);

@@ -1,14 +1,19 @@
+using System.Threading;
+using System.Threading.Tasks;
+using Domain.Interfaces;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Identity.UI.Services;
 using Quartz;
 
 namespace Infrastructure.Jobs;
 
-public class NotificationJob : IJob
+public class NotificationJob(IEmailSender emailSender) : IJob
 {
-    ValueTask IJob.Execute(IJobExecutionContext context, CancellationToken cancellationToken)
+    public async ValueTask Execute(IJobExecutionContext context, CancellationToken cancellationToken)
     {
-        Console.WriteLine("Notification job is working!");
-
-        return ValueTask.CompletedTask;
+        await emailSender.SendEmailAsync(
+            "ismoilsharifzoda37@gmail.com",
+            "SomonTj",
+            "Салом! Это сообщение от SomonTj.");
     }
-
 }

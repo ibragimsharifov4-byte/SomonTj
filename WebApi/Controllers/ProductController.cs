@@ -1,14 +1,15 @@
 using Application.DTOs.Products;
 using Application.Interfaces;
 using Application.Responses;
+using Asp.Versioning;
 using Domain.Filters;
 using Microsoft.AspNetCore.Mvc;
 
 namespace WebApi.Controllers;
 
 [ApiController]
-[Route("api/[controller]")]
-public class ProductController(IProductService service) : ControllerBase
+[ApiVersion("1.0")]
+[Route("api/v{version:apiVersion}/[controller]")]public class ProductController(IProductService service) : ControllerBase
 {
     private readonly IProductService _service = service;
 

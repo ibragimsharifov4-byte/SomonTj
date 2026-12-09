@@ -1,6 +1,7 @@
 using System.Text;
 using Application.Interfaces;
 using Application.Services;
+using Asp.Versioning;
 using Domain.Interfaces;
 using Infrastructure.Data;
 using Infrastructure.Jobs;
@@ -9,6 +10,7 @@ using Infrastructure.Services;
 using Infrastructure.Users;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Identity.UI.Services;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 using Microsoft.OpenApi;
@@ -27,6 +29,15 @@ var jwtAudience = builder.Configuration["Jwt:Audience"]
     ?? throw new InvalidOperationException("JWT audience is not configured.");
 
 builder.Services.AddControllers();
+builder.Services.AddApiVersioning(options =>
+{
+    options.DefaultApiVersion = new ApiVersion(1, 0);
+    options.ApiVersionReader = new UrlSegmentApiVersionReader();
+}).AddApiExplorer(options =>
+{
+    options.GroupNameFormat = "'v'VVV";
+    options.SubstituteApiVersionInUrl = true;
+});
 builder.Services.AddEndpointsApiExplorer();
 
 
@@ -90,7 +101,10 @@ builder.Services
 
 builder.Services.AddAuthorization();
 
+builder.Services.AddMemoryCache();
+
 builder.Services.AddScoped<TokenService>();
+builder.Services.AddScoped<IEmailSender, SmtpEmailSender>();
 
 builder.Services.AddQuartz(x =>
 {
@@ -102,7 +116,7 @@ builder.Services.AddQuartz(x =>
     x.AddTrigger(opts => opts
         .ForJob(jobKey)
         .WithIdentity("NotificationJob-trigger")
-        .WithCronSchedule("0 0 3 * * ?"));
+        .WithCronSchedule("0 0 9 * * ?"));
 });
 
 builder.Services.AddQuartzHostedService(options =>

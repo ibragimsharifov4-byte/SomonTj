@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "FqpFD+K6giw=",
+  "dgSpecHash": "O2ivMTtcxfU=",
   "success": true,
   "projectFilePath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week7\\SomonTj_Final_JWT_fixed\\Application\\Application.csproj",
   "expectedPackageFiles": [
@@ -14,13 +14,13 @@
     "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\10.0.0\\microsoft.entityframeworkcore.abstractions.10.0.0.nupkg.sha512",
     "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\10.0.0\\microsoft.entityframeworkcore.analyzers.10.0.0.nupkg.sha512",
     "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.entityframeworkcore.relational\\10.0.0\\microsoft.entityframeworkcore.relational.10.0.0.nupkg.sha512",
-    "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.extensions.caching.abstractions\\10.0.0\\microsoft.extensions.caching.abstractions.10.0.0.nupkg.sha512",
-    "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.extensions.caching.memory\\10.0.0\\microsoft.extensions.caching.memory.10.0.0.nupkg.sha512",
+    "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.extensions.caching.abstractions\\11.0.1\\microsoft.extensions.caching.abstractions.11.0.1.nupkg.sha512",
+    "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.extensions.caching.memory\\11.0.1\\microsoft.extensions.caching.memory.11.0.1.nupkg.sha512",
     "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.extensions.configuration\\10.0.0\\microsoft.extensions.configuration.10.0.0.nupkg.sha512",
     "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\10.0.0\\microsoft.extensions.configuration.abstractions.10.0.0.nupkg.sha512",
     "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.extensions.configuration.binder\\10.0.0\\microsoft.extensions.configuration.binder.10.0.0.nupkg.sha512",
     "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.0\\microsoft.extensions.dependencyinjection.10.0.0.nupkg.sha512",
-    "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\11.0.1\\microsoft.extensions.dependencyinjection.abstractions.11.0.1.nupkg.sha512",
     "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.extensions.diagnostics.abstractions\\10.0.0\\microsoft.extensions.diagnostics.abstractions.10.0.0.nupkg.sha512",
     "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.extensions.diagnostics.healthchecks\\10.0.0\\microsoft.extensions.diagnostics.healthchecks.10.0.0.nupkg.sha512",
     "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.extensions.diagnostics.healthchecks.abstractions\\10.0.0\\microsoft.extensions.diagnostics.healthchecks.abstractions.10.0.0.nupkg.sha512",
@@ -29,10 +29,10 @@
     "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.extensions.identity.core\\10.0.0\\microsoft.extensions.identity.core.10.0.0.nupkg.sha512",
     "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.extensions.identity.stores\\10.0.0\\microsoft.extensions.identity.stores.10.0.0.nupkg.sha512",
     "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.extensions.logging\\10.0.0\\microsoft.extensions.logging.10.0.0.nupkg.sha512",
-    "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.0\\microsoft.extensions.logging.abstractions.10.0.0.nupkg.sha512",
-    "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.extensions.options\\10.0.0\\microsoft.extensions.options.10.0.0.nupkg.sha512",
+    "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\11.0.1\\microsoft.extensions.logging.abstractions.11.0.1.nupkg.sha512",
+    "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.extensions.options\\11.0.1\\microsoft.extensions.options.11.0.1.nupkg.sha512",
     "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.extensions.options.configurationextensions\\10.0.0\\microsoft.extensions.options.configurationextensions.10.0.0.nupkg.sha512",
-    "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.0\\microsoft.extensions.primitives.10.0.0.nupkg.sha512",
+    "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.extensions.primitives\\11.0.1\\microsoft.extensions.primitives.11.0.1.nupkg.sha512",
     "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.0.1\\microsoft.identitymodel.abstractions.8.0.1.nupkg.sha512",
     "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\8.0.1\\microsoft.identitymodel.jsonwebtokens.8.0.1.nupkg.sha512",
     "C:\\Users\\mardin it\\.nuget\\packages\\microsoft.identitymodel.logging\\8.0.1\\microsoft.identitymodel.logging.8.0.1.nupkg.sha512",
@@ -43,18 +43,94 @@
     "C:\\Users\\mardin it\\.nuget\\packages\\npgsql\\10.0.0\\npgsql.10.0.0.nupkg.sha512",
     "C:\\Users\\mardin it\\.nuget\\packages\\npgsql.entityframeworkcore.postgresql\\10.0.0\\npgsql.entityframeworkcore.postgresql.10.0.0.nupkg.sha512",
     "C:\\Users\\mardin it\\.nuget\\packages\\quartz\\4.9.2\\quartz.4.9.2.nupkg.sha512",
+    "C:\\Users\\mardin it\\.nuget\\packages\\system.diagnostics.diagnosticsource\\11.0.1\\system.diagnostics.diagnosticsource.11.0.1.nupkg.sha512",
     "C:\\Users\\mardin it\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.0.1\\system.identitymodel.tokens.jwt.8.0.1.nupkg.sha512",
     "C:\\Users\\mardin it\\.nuget\\packages\\system.security.cryptography.pkcs\\6.0.2\\system.security.cryptography.pkcs.6.0.2.nupkg.sha512"
   ],
   "logs": [
     {
-      "code": "NU1900",
+      "code": "NU1902",
       "level": "Warning",
-      "message": "Произошла ошибка при получении данных уязвимости пакета: Не удалось загрузить индекс служб для источника https://api.nuget.org/v3/index.json.",
+      "message": "У пакета \"BouncyCastle.Cryptography\" 2.1.1 есть известная уязвимость https://github.com/advisories/GHSA-8xfc-gm6g-vgpv (уровень серьезности: средний)",
       "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week7\\SomonTj_Final_JWT_fixed\\Application\\Application.csproj",
       "warningLevel": 1,
       "filePath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week7\\SomonTj_Final_JWT_fixed\\Application\\Application.csproj",
-      "targetGraphs": []
+      "libraryId": "BouncyCastle.Cryptography",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "У пакета \"BouncyCastle.Cryptography\" 2.1.1 есть известная уязвимость https://github.com/advisories/GHSA-m44j-cfrm-g8qc (уровень серьезности: средний)",
+      "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week7\\SomonTj_Final_JWT_fixed\\Application\\Application.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week7\\SomonTj_Final_JWT_fixed\\Application\\Application.csproj",
+      "libraryId": "BouncyCastle.Cryptography",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "У пакета \"BouncyCastle.Cryptography\" 2.1.1 есть известная уязвимость https://github.com/advisories/GHSA-v435-xc8x-wvr9 (уровень серьезности: средний)",
+      "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week7\\SomonTj_Final_JWT_fixed\\Application\\Application.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week7\\SomonTj_Final_JWT_fixed\\Application\\Application.csproj",
+      "libraryId": "BouncyCastle.Cryptography",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "У пакета \"MailKit\" 4.0.0 есть известная уязвимость https://github.com/advisories/GHSA-9j88-vvj5-vhgr (уровень серьезности: средний)",
+      "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week7\\SomonTj_Final_JWT_fixed\\Application\\Application.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week7\\SomonTj_Final_JWT_fixed\\Application\\Application.csproj",
+      "libraryId": "MailKit",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "У пакета \"MimeKit\" 4.0.0 есть известная уязвимость https://github.com/advisories/GHSA-g7hc-96xr-gvvx (уровень серьезности: средний)",
+      "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week7\\SomonTj_Final_JWT_fixed\\Application\\Application.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week7\\SomonTj_Final_JWT_fixed\\Application\\Application.csproj",
+      "libraryId": "MimeKit",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "У пакета \"MimeKit\" 4.0.0 есть известная уязвимость https://github.com/advisories/GHSA-gmc6-fwg3-75m5 (уровень серьезности: высокий)",
+      "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week7\\SomonTj_Final_JWT_fixed\\Application\\Application.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week7\\SomonTj_Final_JWT_fixed\\Application\\Application.csproj",
+      "libraryId": "MimeKit",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "У пакета \"System.Security.Cryptography.Pkcs\" 6.0.2 есть известная уязвимость https://github.com/advisories/GHSA-555c-2p6r-68mm (уровень серьезности: высокий)",
+      "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week7\\SomonTj_Final_JWT_fixed\\Application\\Application.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week7\\SomonTj_Final_JWT_fixed\\Application\\Application.csproj",
+      "libraryId": "System.Security.Cryptography.Pkcs",
+      "targetGraphs": [
+        "net10.0"
+      ]
     }
   ]
 }

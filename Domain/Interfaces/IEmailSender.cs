@@ -1,6 +1,6 @@
 namespace Domain.Interfaces;
 
-public interface IEmailSender
+public interface dotnetIEmailSender
 {
     Task SendEmailAsync(string to , string subject , string body);
 }
