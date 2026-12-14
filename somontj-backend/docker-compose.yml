@@ -1,0 +1,8 @@
+
+services:
+  api:
+    build: .
+    container_name: my_api
+    ports:
+      - "5000docker run -d -p 5000:8000 --name my-container my-api:8080"
+    restart: always
